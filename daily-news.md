@@ -5,18 +5,18 @@
 返回主文：[机场推荐 2026｜Clash机场 / 节点订阅与科学上网实测](./README.md)
 
 <!-- daily-check start -->
-更新时间：2026年11月30日 06:01:02
+更新时间：2026年11月30日 09:04:55
 
 数据来源：BBC World / NYT World / NPR World（自动抓取 RSS，按发布时间排序，自动去重）
 
-1. [Kim Jong Un to visit China, says state media](https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss)
-2. [Watch: Spain's far right celebrates as it eyes role in power for first time in 51 years](https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss)
-3. [What you need to know about Rodrigo Duterte’s historic ICC trial](https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss)
-4. [Who Is Alberto Núñez Feijóo, Spain’s Presumed New Leader?](https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html)
-5. [Pedro Sánchez Loses Re-Election in Spain to Conservatives](https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html)
-6. [North Korean barbecue boom points to cash influx from war and cyber-crime](https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss)
-7. [Spain's conservative party wins, but will need far-right to govern](https://www.npr.org/2026/11/29/nx-s1-6054932/spains-far-right-to-form-a-coalition-with-conservatives)
-8. [Communities say race for Congo's cobalt is poisoning their lives](https://www.npr.org/2026/11/29/nx-s1-6042912-e1/communities-say-race-for-congos-cobalt-is-poisoning-their-lives)
-9. [He nearly died fighting for ISIS. Now he's starting a new life back home in America](https://www.npr.org/2026/11/29/nx-s1-6022397/he-nearly-died-fighting-for-isis-now-hes-starting-a-new-life-back-home-in-america)
-10. [Harry Styles fan injured after falling from balcony at concert](https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss)
+1. [Vox Party Gains as Spain Swings Right, Testing European Politics](https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html)
+2. [China's Xi Jinping to host North Korea's Kim Jong Un in state visit](https://www.npr.org/2026/11/30/g-s1-156162/china-north-korea-state-visit)
+3. [Brazil legend Neymar passes 500 career goals](https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss)
+4. [North Korean Leader Kim Jong Un to Visit China](https://www.nytimes.com/2026/11/29/world/asia/kim-jong-un-north-korea-china-visit.html)
+5. [Kim Jong Un to visit China, says state media](https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss)
+6. [Chile arrests 14 French athletes for allegedly desecrating archaeological site](https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss)
+7. [Spain's far right eyeing role in power for first time in 51 years](https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss)
+8. [Modi’s Plan to Supersize India’s Parliament Heads to a Vote](https://www.nytimes.com/2026/11/29/world/asia/india-parliament-session-seats-bill-modi.html)
+9. [A Real-Life Riff on ‘The Truman Show’ Shocks Denmark](https://www.nytimes.com/2026/11/30/world/europe/denmark-everyone-loves-rasmus-tv-truman-show.html)
+10. [Pedro Sánchez Loses Re-Election in Spain to Conservatives](https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html)
 <!-- daily-check end -->
