@@ -5,12 +5,12 @@
 返回主文：[机场推荐 2026｜Clash机场 / 节点订阅与科学上网实测](./README.md)
 
 <!-- daily-check start -->
-更新时间：2026年11月30日 04:04:24
+更新时间：2026年11月30日 05:02:17
 
 数据来源：BBC World / NYT World / NPR World（自动抓取 RSS，按发布时间排序，自动去重）
 
 1. [Kim Jong Un to visit China, says state media](https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss)
-2. [Watch: Questions remain as People's Party claims victory in Spain's election](https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss)
+2. [Watch: Spain's far right celebrates as it eyes role in power for first time in 51 years](https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss)
 3. [What you need to know about Rodrigo Duterte’s historic ICC trial](https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss)
 4. [Who Is Alberto Núñez Feijóo, Spain’s Presumed New Leader?](https://www.nytimes.com/2026/11/29/world/europe/alberto-nunez-feijoo-spain.html)
 5. [Pedro Sánchez Loses Re-Election in Spain to Conservatives](https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html)
