@@ -5,18 +5,18 @@
 返回主文：[机场推荐 2026｜Clash机场 / 节点订阅与科学上网实测](./README.md)
 
 <!-- daily-check start -->
-更新时间：2026年12月2日 10:04:14
+更新时间：2026年12月2日 11:03:27
 
 数据来源：BBC World / NYT World / NPR World（自动抓取 RSS，按发布时间排序，自动去重）
 
-1. [Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96](https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss)
-2. [Ugandan music legend Jose Chameleone dies aged 47](https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&at_campaign=rss)
-3. [Chinese cuisine gains Unesco cultural heritage status](https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss)
-4. [Chinese man to be charged with murder after pushing woman onto Tokyo train tracks](https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo?at_medium=RSS&at_campaign=rss)
-5. [What’s Next for Australia After Labor’s ‘Humiliating’ Defeat in Victoria?](https://www.nytimes.com/2026/12/02/world/asia/australia-victoria-election-labor-albanese.html)
-6. [The Indiana Trucker Documenting Life as a Wife Under the Taliban](https://www.nytimes.com/2026/12/02/world/asia/alex-sunny-afghanistan-tiktok.html)
-7. [Israel’s Eisenkot Poised to Form New Government Without Netanyahu](https://www.nytimes.com/2026/12/01/world/middleeast/eisenkot-coalition-forming-new-government.html)
-8. [North Korea and China pledged closer ties in Kim's first state visit](https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss)
-9. [As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets](https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html)
-10. [Republicans say Jensen Huang was evasive in hearing and had 'wilful blindness' in Chinese spy scandal](https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss)
+1. [UK to sanction 'Russia's answer' to Starlink satellite system](https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss)
+2. [The Indiana Trucker Documenting Life as a Wife Under the Taliban](https://www.nytimes.com/2026/12/02/world/asia/alex-sunny-afghanistan-tiktok.html)
+3. [China and North Korea draw closer as Xi and Kim agree to deepen cooperation](https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea)
+4. [US considering new Arctic strategy that would push allies to ramp up security spending](https://www.bbc.co.uk/news/articles/c6y80j3yexgyo?at_medium=RSS&at_campaign=rss)
+5. [Several injured in fire at Central African Republic facility housing US-deported migrants](https://www.bbc.co.uk/news/articles/cme8766k31l5o?at_medium=RSS&at_campaign=rss)
+6. [A Mix of Sorrow, Anger and Cheer as Filipinos Watch Duterte’s Trial](https://www.nytimes.com/2026/12/02/world/asia/philippines-duterte-trial-manila-victims.html)
+7. [Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal’s Political Rift](https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html)
+8. [With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant](https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html)
+9. [Ukraine Women Raped by Russian Soldiers Seek Justice](https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html)
+10. [Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96](https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss)
 <!-- daily-check end -->
