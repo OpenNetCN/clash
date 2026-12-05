@@ -5,18 +5,18 @@
 返回主文：[机场推荐 2026｜Clash机场 / 节点订阅与科学上网实测](./README.md)
 
 <!-- daily-check start -->
-更新时间：2026年12月4日 14:04:01
+更新时间：2026年12月5日 01:05:02
 
 数据来源：BBC World / NYT World / NPR World（自动抓取 RSS，按发布时间排序，自动去重）
 
-1. [Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say](https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html)
-2. [Five killed in explosives accident at Russian nuclear centre, officials say](https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss)
-3. [Turkey Says Its Ancient Treasures Were Stolen. It’s Her Job to Get Them Back.](https://www.nytimes.com/2026/12/04/world/europe/turkey-antiquities.html)
-4. [Jensen Huang says AI chips were smuggled into China in bruising Senate hearing](https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss)
-5. [Nepal’s Official Death Toll From Summer Floods Rises Past 5,000](https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html)
-6. [BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms](https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss)
-7. [‘The Question Is Why’: Europe Ponders Motive as Russia Amplifies Derided Transcript](https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html)
-8. [Senators subpoena Nvidia's board. And, the Gulf war could expand after recent strikes](https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war)
-9. [Attacks on Black Sea Shipping Threaten Global Food Supplies](https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html)
-10. [They left Iraq for a better life. They died on the front lines of Russia's war](https://www.npr.org/2026/12/04/nx-s1-6060506/iraq-russia-ukraine-war-mercenaries)
+1. [Small Plane Drops Leaflets Calling for Overthrow of Cuba’s Government in Havana](https://www.nytimes.com/2026/12/04/world/americas/cuba-government-overthrow-leaflets-havana.html)
+2. [Ex-Trump adviser John Bolton jailed for mishandling classified material](https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss)
+3. [Nvidia shares tumble and US markets slide on ongoing AI concerns](https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss)
+4. [Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress](https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss)
+5. [Cuba condemns plane dropping leaflets for 'violation' of its airspace](https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss)
+6. [She spent millions on her ex-husband and his family - then they brutally killed her](https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss)
+7. [Russia's claims of Burnham-Macron call 'a new low', say UK and France](https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss)
+8. [Five killed in explosion at Russian nuclear centre, officials say](https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss)
+9. [Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week](https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html)
+10. [Planes drop leaflets over Havana calling for free Cuban elections](https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba)
 <!-- daily-check end -->
