@@ -5,7 +5,7 @@
 返回主文：[机场推荐 2026｜Clash机场 / 节点订阅与科学上网实测](./README.md)
 
 <!-- daily-check start -->
-更新时间：2026年12月6日 04:02:59
+更新时间：2026年12月6日 05:04:30
 
 数据来源：BBC World / NYT World / NPR World（自动抓取 RSS，按发布时间排序，自动去重）
 
@@ -17,6 +17,6 @@
 6. [Luigi Mangione's lawyers ask for 25-year maximum prison sentence](https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss)
 7. [Greece tax site temporarily taken offline over cyber-attack](https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss)
 8. [Pilot rescued after US fighter jet downed in Strait of Hormuz](https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss)
-9. [Hezbollah says it is launching political movement to defend its existence](https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss)
+9. [Hezbollah says it is launching political campaign to defend its existence](https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss)
 10. [Trump renames California forest after film star John Wayne](https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss)
 <!-- daily-check end -->
