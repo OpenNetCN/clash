@@ -5,18 +5,18 @@
 返回主文：[机场推荐 2026｜Clash机场 / 节点订阅与科学上网实测](./README.md)
 
 <!-- daily-check start -->
-更新时间：2026年12月5日 15:01:25
+更新时间：2026年12月6日 01:00:34
 
 数据来源：BBC World / NYT World / NPR World（自动抓取 RSS，按发布时间排序，自动去重）
 
-1. [Five killed and foreign hostages seized in militant attack on Pakistan mine](https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss)
-2. [Why Gambia’s Unique Marble Voting System Faces an Uncertain Future](https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html)
-3. [Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says](https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html)
-4. [Pilot rescued after US fighter jet downed in Strait of Hormuz](https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss)
-5. [A Zimbabwean writer won a prestigious literary award, then came the AI allegations](https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic)
-6. [Keep AI under human control or risk extinction, Anthropic investor warns](https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss)
-7. [Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage](https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage)
-8. [Insurgents in Pakistan Attack Vast Mining Project, Taking Hostages, Authorities Say](https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html)
-9. [From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?](https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss)
-10. [Sympathy and Indignation in China After Huang’s Grilling in Congress](https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html)
+1. [Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says](https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html)
+2. [Three foreigners among eight killed in militant attack on Pakistan mine](https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss)
+3. [Young Nigerians going off campus and getting online as social media industry booms](https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms)
+4. [Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan](https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html)
+5. [US military executes Fort Hood attacker by firing squad](https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss)
+6. [Luigi Mangione's lawyers ask for 25-year maximum prison sentence](https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss)
+7. [Greece tax site temporarily taken offline over cyber-attack](https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss)
+8. [Pilot rescued after US fighter jet downed in Strait of Hormuz](https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss)
+9. [Hezbollah says it is launching political movement to defend its existence](https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss)
+10. [Trump renames California forest after film star John Wayne](https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss)
 <!-- daily-check end -->
