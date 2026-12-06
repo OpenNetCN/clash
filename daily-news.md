@@ -5,12 +5,12 @@
 返回主文：[机场推荐 2026｜Clash机场 / 节点订阅与科学上网实测](./README.md)
 
 <!-- daily-check start -->
-更新时间：2026年12月6日 14:03:51
+更新时间：2026年12月6日 15:00:42
 
 数据来源：BBC World / NYT World / NPR World（自动抓取 RSS，按发布时间排序，自动去重）
 
-1. [Surfer dies in shark attack in eastern Australia](https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss)
-2. [Israel’s Eisenkot Pushes to Form a Government as Deadline Looms](https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html)
+1. [Israel’s Eisenkot Pushes to Form a Government as Deadline Looms](https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html)
+2. [Surfer dies in shark attack in eastern Australia](https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss)
 3. [Hamas military chief killed in overnight Gaza strike](https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss)
 4. [Chicago Med star Marlyne Barrett dies aged 48](https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss)
 5. [Crowds gather on Bondi Beach to mark anniversary of mass shooting](https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss)
