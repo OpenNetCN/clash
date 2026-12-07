@@ -5,18 +5,18 @@
 返回主文：[机场推荐 2026｜Clash机场 / 节点订阅与科学上网实测](./README.md)
 
 <!-- daily-check start -->
-更新时间：2026年12月6日 15:00:42
+更新时间：2026年12月7日 01:02:39
 
 数据来源：BBC World / NYT World / NPR World（自动抓取 RSS，按发布时间排序，自动去重）
 
-1. [Israel’s Eisenkot Pushes to Form a Government as Deadline Looms](https://www.nytimes.com/2026/12/06/world/middleeast/israel-eisenkot-netanyahu-government.html)
-2. [Surfer dies in shark attack in eastern Australia](https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss)
-3. [Hamas military chief killed in overnight Gaza strike](https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss)
-4. [Chicago Med star Marlyne Barrett dies aged 48](https://www.bbc.co.uk/news/articles/c6vg2j2x92dno?at_medium=RSS&at_campaign=rss)
-5. [Crowds gather on Bondi Beach to mark anniversary of mass shooting](https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss)
-6. [Fire breaks out in Chinese traffic tunnel, killing 26](https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26)
-7. ['Cutting contact with my family was devastating, but I found peace'](https://www.bbc.co.uk/news/articles/cqkgmknzj3n8o?at_medium=RSS&at_campaign=rss)
-8. [Canada's Barrick suspends Pakistan mining operations after militants kill 8](https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8)
-9. [Do Chinese Citizens Have to Tell All to the Communist Party?](https://www.nytimes.com/2026/12/06/world/asia/nvidia-congress-communist-party-china.html)
-10. [My Father’s Rusting Rifle and India’s Lost Love for Guns](https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html)
+1. [Fighter jet downed near Hormuz was 'friendly fire' incident, US military says](https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss)
+2. [Gadi Eisenkot Says He Is Ready to Form New Government in Israel](https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html)
+3. [Ukraine’s General Drapatyi Sees “No Reason” for Talks With Russia](https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html)
+4. [Yemen’s Houthis Hit Saudi Skyscraper in Riyadh](https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html)
+5. [Israel's Gadi Eisenkot announces formation of government](https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government)
+6. [Two years after the fall of Assad regime, some Syrian minorities worry for the future](https://www.npr.org/2026/12/06/nx-s1-6054885/two-years-after-the-fall-of-assad-regime-some-syrian-minorities-worry-for-the-future)
+7. [Eisenkot says he's ready to form Israeli government](https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss)
+8. [Gambia’s President, Adama Barrow, Wins Third Term Despite Pledge](https://www.nytimes.com/2026/12/06/world/africa/gambia-adama-barrow-election.html)
+9. [Gadi Eisenkot set to become Israel's next prime minister: Here's what to know](https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot)
+10. [Democratic Senate leader Chuck Schumer will not seek re-election in 2028](https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss)
 <!-- daily-check end -->
