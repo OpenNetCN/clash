@@ -5,18 +5,18 @@
 返回主文：[机场推荐 2026｜Clash机场 / 节点订阅与科学上网实测](./README.md)
 
 <!-- daily-check start -->
-更新时间：2026年12月12日 06:02:49
+更新时间：2026年12月12日 10:04:14
 
 数据来源：BBC World / NYT World / NPR World（自动抓取 RSS，按发布时间排序，自动去重）
 
-1. [Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires](https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss)
-2. [Senate passes funding bill to avert US government shutdown](https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss)
-3. [One person killed in 'targeted attack on Muslim community' at Milwaukee mosque](https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss)
-4. [Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine](https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss)
-5. [U.S. draw sets up Sweden showdown at 2027 Women's World Cup](https://www.npr.org/2026/12/11/nx-s1-6069495/fifa-womens-world-cup-soccer-brazil-2027)
-6. [Trump and Putin Announce Holiday Cease-Fire in Ukraine War](https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html)
-7. [Harry, Meghan and ex-PMs' passports appear to have been exposed in breach](https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss)
-8. [Narenda Modi, India’s Prime Minister, Visits Canada and the U.S.: What to Know](https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html)
-9. [Israel’s New Government Vows to Reinstate Key Tool to Curb Settler Violence](https://www.nytimes.com/2026/12/11/world/middleeast/israel-eisenkot-cabinet-meeting-netanyahu.html)
-10. [Car Bomb Attack, a First in Kyiv, Unnerves Ukraine’s Capital](https://www.nytimes.com/2026/12/11/world/europe/car-bomb-kyiv-ukraine-war.html)
+1. [A huge blast at a Serbian explosives factory causes fatalities and injures hundreds](https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds)
+2. [Gotye sues Doechii over sample from Somebody That I Used To Know](https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss)
+3. [Ryanair and Jet2 hit by data breach on 575,000 passengers](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss)
+4. [Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires](https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss)
+5. [Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand.](https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html)
+6. [From the French Riviera, the Mayor of Cannes Shakes Up France’s Election](https://www.nytimes.com/2026/12/12/world/europe/david-lisnard-france-president.html)
+7. [Harry Potter and the Prisoners of the Christmas Market Queue](https://www.nytimes.com/2026/12/12/world/europe/harry-potter-munich-christmas-market.html)
+8. [He Helped Topple Maduro. A Giant Oil Deal Was His Reward.](https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html)
+9. [Senate passes funding bill to avert US government shutdown](https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss)
+10. [One person killed in 'targeted attack on Muslim community' at Milwaukee mosque](https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss)
 <!-- daily-check end -->
