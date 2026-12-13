@@ -5,14 +5,14 @@
 返回主文：[机场推荐 2026｜Clash机场 / 节点订阅与科学上网实测](./README.md)
 
 <!-- daily-check start -->
-更新时间：2026年12月13日 13:00:48
+更新时间：2026年12月13日 14:03:24
 
 数据来源：BBC World / NYT World / NPR World（自动抓取 RSS，按发布时间排序，自动去重）
 
-1. [A 116-year-old Pennsylvania woman has been named the world's oldest person](https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116)
-2. [Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal](https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html)
-3. [How Ukrainians Seized Professor Molchanov, a Russian Research Vessel](https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html)
-4. [Eisenkot Gets to Work in Israel Even as Protests Erupt](https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html)
+1. [Eisenkot Gets to Work in Israel Even as Protests Erupt](https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html)
+2. [A 116-year-old Pennsylvania woman has been named the world's oldest person](https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116)
+3. [Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal](https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html)
+4. [How Ukrainians Seized Professor Molchanov, a Russian Research Vessel](https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html)
 5. [UNRWA's interim chief fights to keep the agency alive](https://www.npr.org/2026/12/13/nx-s1-6070490/unrwas-interim-chief-fights-to-keep-the-agency-alive)
 6. [Stonehenge will host weddings starting in 2027](https://www.npr.org/2026/12/13/nx-s1-6070912/stonehenge-will-host-weddings-starting-in-2027)
 7. [Deported to a country she has no ties to, a longtime U.S. worker waits in limbo](https://www.npr.org/2026/12/13/nx-s1-6065814/deported-to-a-country-she-has-no-ties-to-a-longtime-u-s-worker-waits-in-limbo)
