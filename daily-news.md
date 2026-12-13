@@ -5,18 +5,18 @@
 返回主文：[机场推荐 2026｜Clash机场 / 节点订阅与科学上网实测](./README.md)
 
 <!-- daily-check start -->
-更新时间：2026年12月12日 15:00:20
+更新时间：2026年12月13日 01:02:37
 
 数据来源：BBC World / NYT World / NPR World（自动抓取 RSS，按发布时间排序，自动去重）
 
-1. [Live Updates: At Least 7 Killed in Blasts at Serbian Explosives Plant](https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion)
-2. [One person killed in 'targeted attack on Muslim community' at Milwaukee mosque](https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss)
-3. [Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile](https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain)
-4. [Ex-Catalan president renews independence call after returning to Spain from exile](https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss)
-5. [Strike on Yemen Prison Kills Dozens, Houthi Health Ministry Says](https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html)
-6. [Gaza doctors save baby delivered from mother killed in Israeli air strike](https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss)
-7. [Will the UN enter the new year without a secretary-general?](https://www.npr.org/2026/12/12/nx-s1-6071595/will-the-un-enter-the-new-year-without-a-secretary-general)
-8. ['It's a catastrophe': Moment blast rips through Serbia explosives factory](https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss)
-9. [Ryanair and Jet2 hit by data breach on 575,000 passengers](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss)
-10. [U.S. Trade and Tech Pressure on Asia Could Be Mexico’s Opening](https://www.nytimes.com/2026/12/12/world/asia/nvidia-mexico-asia-trump-china.html)
+1. [Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US](https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss)
+2. [Canada and India Reach Sweeping Trade Deal](https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html)
+3. [Massive explosion rips through Serbian sky early Saturday morning](https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning)
+4. [500 applications and no luck: A top student's battle to find a job in China](https://www.bbc.co.uk/news/articles/crwy4kgk9q32o?at_medium=RSS&at_campaign=rss)
+5. [He Helped Topple Maduro. A Giant Oil Deal Was His Reward.](https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html)
+6. [As attacks ramp up on Kyiv, Russia says diplomats remain at their own peril](https://www.npr.org/2026/12/12/nx-s1-6070527/as-attacks-ramp-up-on-kyiv-russia-says-diplomats-remain-at-their-own-peril)
+7. [Blast at Serbia explosives factory kills 11 and injures more than 1,700](https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss)
+8. [Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds](https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html)
+9. [Serbia explosion survivors describe waking to screams and blasts rocking homes](https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss)
+10. [Belgium's prime minister resigns after failed budget negotiations](https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss)
 <!-- daily-check end -->
