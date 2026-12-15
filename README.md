@@ -4,7 +4,7 @@
 [![stars](https://img.shields.io/github/stars/OpenNetCN/clash?style=flat)](https://github.com/OpenNetCN/clash/stargazers)
 [![issues](https://img.shields.io/github/issues/OpenNetCN/clash)](https://github.com/OpenNetCN/clash/issues)
 
-📅 **内容最后更新：2026年12月13日**
+📅 **内容最后更新：2026年12月14日**
 
 本页面向寻找 **稳定机场、Clash机场、节点订阅与 AI 工具连接方案** 的用户，整理八家机场的购买门槛、客户端限制和配置方法。科学上网、魔法上网或梯子服务是否适合你，先看常用设备与目标平台，再比较价格。
 
