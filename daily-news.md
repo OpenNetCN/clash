@@ -5,18 +5,18 @@
 返回主文：[机场推荐 2026｜Clash机场 / 节点订阅与科学上网实测](./README.md)
 
 <!-- daily-check start -->
-更新时间：2026年12月16日 09:03:31
+更新时间：2026年12月16日 10:01:55
 
 数据来源：BBC World / NYT World / NPR World（自动抓取 RSS，按发布时间排序，自动去重）
 
-1. [G20 Live Updates: Trump Ends Summit With Criticism of Zelensky and Dinner With Xi](https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit)
-2. [Russia and Ukraine say they've exchanged 500 prisoners from each side](https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap)
-3. [Trump closes G20 summit saying Putin wants a deal, but Zelensky does not](https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss)
-4. [G20 exposes rifts between Trump and allies on Russia](https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss)
-5. [Russia and Ukraine Swap Record Number of POWs](https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html)
-6. [Russia and Ukraine begin largest prisoner exchange of the war](https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss)
-7. [With Each Pro-Russia Move by Trump, Ukrainians’ Faith in Talks Evaporates](https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html)
-8. [Seeing Leonardo da Vinci's Last Supper to get easier - but more expensive](https://www.bbc.co.uk/news/articles/cjkgke6146yyo?at_medium=RSS&at_campaign=rss)
-9. [Saddam Hussein's interrogator reveals intimate details about the fallen dictator](https://www.npr.org/2026/12/15/nx-s1-6078298/saddam-hussein-iterrogation-george-piro)
-10. [U.K. Orders Inquiry After Leak of Ambassador’s Trump Memo](https://www.nytimes.com/2026/12/15/world/europe/uk-ambassador-trump-memo-leak.html)
+1. [Trump closes G20 summit saying Putin wants a deal, but Zelensky does not](https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss)
+2. [Ukrainian lawmaker discusses war in Ukraine as it approaches the five-year mark](https://www.npr.org/2026/12/16/nx-s1-6079935/ukrainian-lawmaker-discusses-war-in-ukraine-as-it-approaches-the-five-year-mark)
+3. [Ukraine and Russia swap prisoners ahead of ceasefire](https://www.npr.org/2026/12/16/nx-s1-6080218/ukraine-and-russia-swap-prisoners-ahead-of-ceasefire)
+4. [Trump Ends G20 Summit With Criticism of Zelensky and Dinner With Xi](https://www.nytimes.com/live/2026/12/15/us/trump-g20-summit)
+5. [Takeaways from Trump-Xi meeting at G20](https://www.npr.org/2026/12/16/nx-s1-6079932/takeaways-from-trump-xi-meeting-at-g20)
+6. [Trump-hosted G20 summit wraps up](https://www.npr.org/2026/12/16/nx-s1-6080000/trump-hosted-g20-summit-wraps-up)
+7. [Russia and Ukraine say they've exchanged 500 prisoners from each side](https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap)
+8. [G20 exposes rifts between Trump and allies on Russia](https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss)
+9. [Russia and Ukraine Swap Record Number of POWs](https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html)
+10. [Russia and Ukraine begin largest prisoner exchange of the war](https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss)
 <!-- daily-check end -->
