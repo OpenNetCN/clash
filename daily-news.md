@@ -5,18 +5,18 @@
 返回主文：[机场推荐 2026｜Clash机场 / 节点订阅与科学上网实测](./README.md)
 
 <!-- daily-check start -->
-更新时间：2026年12月17日 14:01:02
+更新时间：2026年12月17日 15:01:31
 
 数据来源：BBC World / NYT World / NPR World（自动抓取 RSS，按发布时间排序，自动去重）
 
-1. [Ebola Inches Toward a Megacity, and a Nightmare Scenario Looms](https://www.nytimes.com/2026/12/17/world/africa/ebola-inches-toward-a-megacity-and-a-nightmare-scenario-looms.html)
-2. [Israel’s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says](https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html)
+1. [Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says](https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss)
+2. [TikTok fined €1.9bn and told to stop 'addictive features'](https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss)
 3. [UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate](https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html)
-4. [Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote](https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html)
-5. [Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force](https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html)
-6. [Teacher fined for taping children's mouths in Swedish preschool class](https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss)
-7. [TikTok fined €1.9bn and told to stop 'addictive features'](https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss)
-8. [Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case](https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick)
-9. [Congress to vote on overriding Trump after he vetoes new Epstein bill](https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss)
-10. [How Iran Uses Billions in Gold to Evade U.S. Sanctions](https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html)
+4. [Pilots were warned of bad weather before fatal Florida jet crash](https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss)
+5. [Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms](https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html)
+6. [Israel’s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says](https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html)
+7. [Israel's new government condemned for advancing plans for 3,000 settler homes](https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss)
+8. [Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote](https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html)
+9. [Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force](https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html)
+10. [Teacher fined for taping children's mouths in Swedish preschool class](https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss)
 <!-- daily-check end -->
