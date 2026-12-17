@@ -5,18 +5,18 @@
 返回主文：[机场推荐 2026｜Clash机场 / 节点订阅与科学上网实测](./README.md)
 
 <!-- daily-check start -->
-更新时间：2026年12月17日 13:00:49
+更新时间：2026年12月17日 14:01:02
 
 数据来源：BBC World / NYT World / NPR World（自动抓取 RSS，按发布时间排序，自动去重）
 
-1. [Israel’s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says](https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html)
-2. [UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate](https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html)
-3. [TikTok fined €1.9bn and told to stop 'addictive features'](https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss)
-4. [Ebola Inches Toward a Megacity, and a Nightmare Scenario Looms](https://www.nytimes.com/2026/12/17/world/africa/ebola-inches-toward-a-megacity-and-a-nightmare-scenario-looms.html)
-5. [Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case](https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick)
-6. [Congress to vote on overriding Trump after he vetoes new Epstein bill](https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss)
-7. [How Iran Uses Billions in Gold to Evade U.S. Sanctions](https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html)
-8. [Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force](https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html)
-9. [France’s Far Right Joins Memorial to Holocaust Survivor, Spurring Furor](https://www.nytimes.com/2026/12/17/world/europe/france-holocaust-kolinka-far-right.html)
-10. [Seven missing after fire breaks out on tanker off Djibouti's coast](https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss)
+1. [Ebola Inches Toward a Megacity, and a Nightmare Scenario Looms](https://www.nytimes.com/2026/12/17/world/africa/ebola-inches-toward-a-megacity-and-a-nightmare-scenario-looms.html)
+2. [Israel’s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says](https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html)
+3. [UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate](https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html)
+4. [Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote](https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html)
+5. [Trump’s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force](https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html)
+6. [Teacher fined for taping children's mouths in Swedish preschool class](https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss)
+7. [TikTok fined €1.9bn and told to stop 'addictive features'](https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss)
+8. [Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case](https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick)
+9. [Congress to vote on overriding Trump after he vetoes new Epstein bill](https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss)
+10. [How Iran Uses Billions in Gold to Evade U.S. Sanctions](https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html)
 <!-- daily-check end -->
