@@ -5,13 +5,13 @@
 返回主文：[机场推荐 2026｜Clash机场 / 节点订阅与科学上网实测](./README.md)
 
 <!-- daily-check start -->
-更新时间：2026年12月18日 03:02:04
+更新时间：2026年12月18日 06:00:59
 
 数据来源：BBC World / NYT World / NPR World（自动抓取 RSS，按发布时间排序，自动去重）
 
-1. [Board of Peace and Cairo sign deal to train new Gaza police force in Egypt](https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss)
-2. ['Chaos phase of cyber security is here' - how one AI tool is supercharging hacking](https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss)
-3. [New Epstein files bill becomes law after US Congress overrides Trump veto](https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss)
+1. [Trump says he has 'nothing to hide' after Congress overrides Epstein files veto](https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss)
+2. [Board of Peace and Cairo sign deal to train new Gaza police force in Egypt](https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss)
+3. ['Chaos phase of cyber security is here' - how one AI tool is supercharging hacking](https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss)
 4. [US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing](https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss)
 5. [UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate](https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html)
 6. [Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry](https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss)
