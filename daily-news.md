@@ -5,18 +5,18 @@
 返回主文：[机场推荐 2026｜Clash机场 / 节点订阅与科学上网实测](./README.md)
 
 <!-- daily-check start -->
-更新时间：2026年12月18日 08:03:18
+更新时间：2026年12月18日 10:04:57
 
 数据来源：BBC World / NYT World / NPR World（自动抓取 RSS，按发布时间排序，自动去重）
 
-1. [Anthropic unveils hundreds of potential biological AI discoveries](https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss)
-2. [Sara Duterte says she accepts verdict ousting her as Philippines Vice President](https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss)
-3. [Trump says he has 'nothing to hide' after Congress overrides Epstein files veto](https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss)
-4. [Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says](https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss)
-5. [Luigi Mangione faces up to life in prison at Friday sentencing](https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss)
-6. [Board of Peace and Cairo sign deal to train new Gaza police force in Egypt](https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss)
-7. ['Chaos phase of cyber-security is here' - how one AI tool is supercharging hacking](https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss)
-8. [UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate](https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html)
-9. [Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry](https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss)
-10. [The EU fines TikTok $2 billion over its 'addictive' design](https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok)
+1. [With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion](https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html)
+2. [As data centers boom in Brazil, some Brazilians worry about climate impacts](https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas)
+3. [Poland, U.K. Hacks by Secretive Russian Agency Signal Shift](https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html)
+4. [Trump says he has 'nothing to hide' after Congress overrides Epstein files veto](https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss)
+5. [Why Europe Struggles to Stop Russia’s Shadow War](https://www.nytimes.com/2026/12/18/world/europe/russia-hybrid-shadow-war-europe-what-to-know.html)
+6. [Ukraine strikes Russian bridge to Crimea, Moscow-installed official says](https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss)
+7. [British Prime Minister proposes to abolish the House of Lords](https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-to-abolish-the-house-of-lords)
+8. [Germany Is Set to Give Vast New Powers to Intelligence Agencies](https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html)
+9. [Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says](https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss)
+10. [Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed](https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss)
 <!-- daily-check end -->
