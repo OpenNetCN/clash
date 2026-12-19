@@ -5,18 +5,18 @@
 返回主文：[机场推荐 2026｜Clash机场 / 节点订阅与科学上网实测](./README.md)
 
 <!-- daily-check start -->
-更新时间：2026年12月18日 15:00:52
+更新时间：2026年12月19日 02:00:46
 
 数据来源：BBC World / NYT World / NPR World（自动抓取 RSS，按发布时间排序，自动去重）
 
-1. [Ukraine strikes Russian bridge to Crimea, Russia says](https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss)
-2. [German states back commission to assess possible AfD ban](https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss)
-3. [Germany Gives Vast New Powers to Intelligence Agencies](https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html)
-4. [Justin Timberlake tells documentary he was abused as a toddler](https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss)
-5. [Eight people die as floods hit Tanzania's main city](https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss)
-6. [Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.](https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html)
-7. [At least 14 migrants dead as dinghy hits rocks off Italian island](https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss)
-8. [Secretary-General António Guterres bids farewell to the U.N. 'deeply troubled'](https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres)
-9. [With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion](https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html)
-10. [Nightly Clashes in Lebanon Test Whether Hezbollah Still Calls the Shots](https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html)
+1. ['Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony](https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss)
+2. [US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster](https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss)
+3. [Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO](https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss)
+4. [In Italy, a new generation of peace activists pushes back as European countries rearm](https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm)
+5. [Ukraine strikes Russian bridge to Crimea, Russia says](https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss)
+6. [Chile firefighters and forestry workers get long jail terms for starting deadly blazes](https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss)
+7. [UN peacekeepers to phase out Lebanon withdrawal over next year](https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss)
+8. [Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial](https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss)
+9. [Firefighters in Chile Started a Deadly Fire. Police Still Ask Why.](https://www.nytimes.com/2026/12/18/world/americas/chile-wildfire-arson-firefighters.html)
+10. [Mexican Journalist Gets Justice Against the Man Convicted of Ordering Her Torture](https://www.nytimes.com/2026/12/18/world/americas/mexico-lydia-cacho-governor-sentence.html)
 <!-- daily-check end -->
