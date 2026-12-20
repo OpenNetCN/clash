@@ -5,13 +5,13 @@
 返回主文：[机场推荐 2026｜Clash机场 / 节点订阅与科学上网实测](./README.md)
 
 <!-- daily-check start -->
-更新时间：2026年12月20日 12:01:44
+更新时间：2026年12月20日 13:02:42
 
 数据来源：BBC World / NYT World / NPR World（自动抓取 RSS，按发布时间排序，自动去重）
 
 1. [Hezbollah Supporters Protest Lebanese Government in Beirut](https://www.nytimes.com/2026/12/20/world/middleeast/lebanon-hezbollah-beirut-protests.html)
 2. [Jordan executes three men over deadly church shooting](https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss)
-3. [Eisenkot says government 'will not surrender' as Israel protests turn violent](https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss)
+3. [Israeli PM Eisenkot says government 'will not surrender' as protests turn violent](https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss)
 4. [How Pride and Politics Contributed to Nepal’s Flood Catastrophe](https://www.nytimes.com/2026/12/20/world/asia/nepal-floods-rescue-china.html)
 5. [Iran bans sale of GTA 6 over violence and nudity](https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss)
 6. [Thousands Demonstrate Against Eisenkot’s Government in Israel](https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html)
