@@ -5,12 +5,12 @@
 返回主文：[机场推荐 2026｜Clash机场 / 节点订阅与科学上网实测](./README.md)
 
 <!-- daily-check start -->
-更新时间：2026年12月22日 01:00:40
+更新时间：2026年12月22日 02:03:26
 
 数据来源：BBC World / NYT World / NPR World（自动抓取 RSS，按发布时间排序，自动去重）
 
-1. [Why Canada is asking citizens to keep cash on hand](https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss)
-2. [US Congress passes AI chip export restrictions in wake of Nvidia scandal](https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss)
+1. [US Congress passes AI chip export restrictions in wake of Nvidia scandal](https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss)
+2. [Why Canada is asking citizens to keep cash on hand](https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss)
 3. [United Nations Set to Appoint a ‘Caretaker’ Leader as Crisis Looms](https://www.nytimes.com/2026/12/21/world/americas/un-interim-secretary-general.html)
 4. [Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace](https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss)
 5. [Israel Boosts Security Around Minister Amid Right-Wing Protests](https://www.nytimes.com/2026/12/21/world/middleeast/israel-protests-security-minister-netanyahu.html)
