@@ -5,18 +5,18 @@
 返回主文：[机场推荐 2026｜Clash机场 / 节点订阅与科学上网实测](./README.md)
 
 <!-- daily-check start -->
-更新时间：2026年12月22日 15:04:48
+更新时间：2026年12月23日 01:00:23
 
 数据来源：BBC World / NYT World / NPR World（自动抓取 RSS，按发布时间排序，自动去重）
 
-1. [Major Xbox outage stops some gamers from logging in and playing games](https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss)
-2. [As famine looms, the people of the world's youngest nation are losing hope](https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan)
-3. [China and EU criticise US move to restrict AI chip exports](https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss)
-4. [What to Know About the Mysterious New MERS Cases in China](https://www.nytimes.com/2026/12/22/world/asia/mers-cases-china-symptoms-virus.html)
-5. [New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda](https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss)
-6. [Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion](https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html)
-7. [China warns of countermeasures if U.S. enacts Congress' AI export controls](https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls)
-8. [North Korean leader Kim calls for further expansion of nuclear forces in 2027](https://www.npr.org/2026/12/22/g-s1-160808/north-korean-leader-kim-calls-for-further-expansion-of-nuclear-forces-in-2027)
-9. [Australia says criminal groups, not state actors, are behind a wave of cyberattacks](https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks)
-10. [For First Time Since 1940s, Steelworks in Ukrainian City Go Cold](https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html)
+1. [Trump confirms deal to sell historic property near White House to his library foundation](https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss)
+2. [On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government](https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html)
+3. [New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda](https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss)
+4. [Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire](https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss)
+5. [Prosecutors Say a Vampire Novel Inspired a Murder. They Arrested Its Author.](https://www.nytimes.com/2026/12/22/world/americas/mexico-novel-killing-author-arrested.html)
+6. [What to Know About the Anti-Government Protests in Israel](https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html)
+7. [SpaceX makes historic double catch of Starship rocket](https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss)
+8. [What we know about Ukraine's new ballistic missile](https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss)
+9. [Drones Appear to Have Ignited Serbian Arms Plant on Russian Orders](https://www.nytimes.com/2026/12/22/world/europe/serbia-explosions-russia-drones.html)
+10. [In a Roar of Rock and Mud From Nepal’s Flood, She Was Orphaned](https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html)
 <!-- daily-check end -->
