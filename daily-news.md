@@ -5,18 +5,18 @@
 返回主文：[机场推荐 2026｜Clash机场 / 节点订阅与科学上网实测](./README.md)
 
 <!-- daily-check start -->
-更新时间：2026年12月29日 10:00:35
+更新时间：2026年12月29日 13:04:55
 
 数据来源：BBC World / NYT World / NPR World（自动抓取 RSS，按发布时间排序，自动去重）
 
-1. [U.S. strike on Cuba draws global criticism](https://www.npr.org/2026/12/29/nx-s1-6094448/u-s-strike-on-cuba-draws-global-criticism)
-2. [Ukrainian pilot among four killed in plane crash near Nigerian airport](https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss)
-3. [Cuba Updates: Trump Claims U.S. Faced ‘Direct’ Threat While Warning Leaders in Havana](https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military)
-4. [Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy](https://www.nytimes.com/2026/12/28/world/americas/cuba-us-attack-trump-latin-america.html)
-5. [Palestinian death toll from the Israel-Hamas war has reached 75,000](https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza)
-6. [Putin admits Russian missile crossed into Finland in an 'unintentional' incident](https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile)
-7. [UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict](https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss)
-8. [Democrats push war powers measure after Trump's strikes on Cuba](https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss)
-9. [How Berlin is trying to get ahead of New Year's Eve fireworks accidents](https://www.npr.org/2026/12/28/nx-s1-6087803/how-berlin-is-trying-to-get-ahead-of-new-years-eve-fireworks-accidents)
-10. [Hasina's foiled homecoming tests India's gamble on Bangladesh](https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss)
+1. [Live Updates: World Leaders Weigh Response to Cuba Attack as U.N. Prepares to Meet](https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump)
+2. [Many Cubans Worry More About Daily Survival Than Further Attacks](https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html)
+3. [U.S. strikes on Cuba send ripples abroad. And, the science of keeping crime down](https://www.npr.org/2026/12/29/g-s1-161482/up-first-newsletter-trump-cuba-reactions-crime-numbers-ice-doctors-moral-code)
+4. [In the U.S. Strike on Cuba, Unsettling Signals for Taiwan](https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html)
+5. [UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict](https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss)
+6. [U.N. Security Council to hold emergency meeting on Trump's Cuba attack](https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack)
+7. [Pope welcomes Chow Chow puppy Max to Vatican](https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss)
+8. [Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria](https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html)
+9. [U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts](https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html)
+10. [‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea](https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html)
 <!-- daily-check end -->
