@@ -5,11 +5,11 @@
 返回主文：[机场推荐 2026｜Clash机场 / 节点订阅与科学上网实测](./README.md)
 
 <!-- daily-check start -->
-更新时间：2026年12月30日 07:02:15
+更新时间：2026年12月30日 08:02:02
 
 数据来源：BBC World / NYT World / NPR World（自动抓取 RSS，按发布时间排序，自动去重）
 
-1. [Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN](https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss)
+1. [Trump says US talking to Cuba 'on daily basis' after strikes](https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss)
 2. [Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana](https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump)
 3. [AI allegations against award-winning Australian writer prompt magazine to remove stories](https://www.bbc.co.uk/news/articles/cjy55nv46xzpo?at_medium=RSS&at_campaign=rss)
 4. [Adoption rights campaigner Philomena Lee dies](https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss)
