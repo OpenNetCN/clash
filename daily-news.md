@@ -5,12 +5,12 @@
 返回主文：[机场推荐 2026｜Clash机场 / 节点订阅与科学上网实测](./README.md)
 
 <!-- daily-check start -->
-更新时间：2026年12月30日 03:04:39
+更新时间：2026年12月30日 04:00:55
 
 数据来源：BBC World / NYT World / NPR World（自动抓取 RSS，按发布时间排序，自动去重）
 
-1. [Google says cutting-edge AI code stolen in Christmas hack](https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss)
-2. [Live Updates: U.S. and Cuba Spar at U.N. Meeting](https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump)
+1. [Cuba Updates: Nations Spar at U.N. Meeting Over U.S. Attack on Havana](https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump)
+2. [Google says cutting-edge AI code stolen in Christmas hack](https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss)
 3. [Four dead after storms in US northeast as West Coast braces for severe weather](https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss)
 4. [Eleven-year-old becomes Mongolia's top Buddhist leader](https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss)
 5. [Cuba backlash puts distance between US and European allies](https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss)
