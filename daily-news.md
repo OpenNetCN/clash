@@ -5,12 +5,12 @@
 返回主文：[机场推荐 2026｜Clash机场 / 节点订阅与科学上网实测](./README.md)
 
 <!-- daily-check start -->
-更新时间：2026年12月31日 01:02:33
+更新时间：2026年12月31日 03:02:24
 
 数据来源：BBC World / NYT World / NPR World（自动抓取 RSS，按发布时间排序，自动去重）
 
-1. [Organisers halt Rose Parade as California pummelled by relentless storm](https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss)
-2. [Cuban dissidents and human rights groups say government is cracking down](https://www.npr.org/2026/12/30/nx-s1-6096087/cuban-dissidents-and-human-rights-groups-say-government-is-cracking-down)
+1. [Australian supermarket giant Woolworths says cyber-attack cost it $647m](https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss)
+2. [Bishop says more than 30 Christians beheaded in Mozambique](https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss)
 3. [A Cyberattack on Ecuador Raises Fears of a Turbulent Future of Hacks](https://www.nytimes.com/2026/12/30/world/americas/ecuador-cyberattack.html)
 4. [After U.S. Strike on Cuba, Kim Jong-un Vows North Korea Will Deploy More Long-Range Missiles](https://www.nytimes.com/2026/12/29/world/asia/north-korea-missiles-trump-cuba.html)
 5. [Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce](https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html)
