@@ -5,18 +5,18 @@
 返回主文：[机场推荐 2026｜Clash机场 / 节点订阅与科学上网实测](./README.md)
 
 <!-- daily-check start -->
-更新时间：2027年1月1日 15:04:39
+更新时间：2027年1月2日 02:02:58
 
 数据来源：BBC World / NYT World / NPR World（自动抓取 RSS，按发布时间排序，自动去重）
 
-1. [Israeli Strikes Kill 14 People in Gaza, Health Officials Say](https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html)
-2. [From Manicures to Munitions: Ukraine’s Drone Makers Find a Hidden Weapon](https://www.nytimes.com/2027/01/01/world/europe/ukraine-drones-russia-war.html)
-3. [Iran to Host Talks With Regional Powers as Trump Weighs Strikes](https://www.nytimes.com/2027/01/01/world/middleeast/iran-us-war-regional-talks-planned-tehran.html)
-4. [News of Kashmir avalanche did not reach outside world for days, locals tell BBC](https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss)
-5. [Trump weighs new attacks on Iran. And, what the world can expect for the year ahead](https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027)
-6. [As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace](https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html)
-7. [Pope urges peace and salvation for world dominated by 'worship of power'](https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message)
-8. [In pictures: World rings in new year with spectacular celebrations](https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss)
-9. [Israeli strikes kill 13 Palestinians in Gaza, rescuers say](https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss)
-10. [Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country](https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss)
+1. [The U.S. and Israel have launched new strikes against Iran](https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran)
+2. [Burnham urged alternative to Iran strikes in Trump call, No 10 says](https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss)
+3. [Israeli Strikes Kill 18 People in Gaza, Health Officials Say](https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html)
+4. [Avalanches kill dozens in the Indian Himalayas](https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas)
+5. [As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace](https://www.nytimes.com/2027/01/01/world/europe/pope-peace-day-homily.html)
+6. [For decades, this sculptor has carved the faces of famous Georgians in huge boulders](https://www.npr.org/2027/01/01/nx-s1-6085668/for-decades-this-sculptor-has-carved-the-faces-of-famous-georgians-in-huge-boulders)
+7. [Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say](https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss)
+8. [Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada](https://www.nytimes.com/2027/01/01/world/americas/carney-trump-canada-tariffs.html)
+9. [Truck explosion in New York City injures eight people](https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss)
+10. [Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them](https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html)
 <!-- daily-check end -->
